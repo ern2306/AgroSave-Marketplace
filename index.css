@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+@layer base {
+  :root {
+    --background: 120 20% 97%;
+    --foreground: 150 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 10% 15%;
+
+    --primary: 142 60% 38%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 140 50% 94%;
+    --primary-dark: 142 70% 28%;
+
+    --secondary: 38 92% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 120 10% 93%;
+    --muted-foreground: 150 5% 45%;
+
+    --accent: 142 40% 90%;
+    --accent-foreground: 142 60% 30%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 10% 88%;
+    --input: 120 10% 88%;
+    --ring: 142 60% 38%;
+
+    --radius: 0.75rem;
+
+    --splash-bg: 120 30% 96%;
+
+    --nav-bg: 0 0% 100%;
+    --nav-active: 142 60% 38%;
+    --nav-inactive: 150 5% 55%;
+
+    --wallet-gradient-from: 142 60% 38%;
+    --wallet-gradient-to: 142 70% 28%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 55%;
+    --warning-foreground: 0 0% 100%;
+    --info: 210 80% 55%;
+    --info-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 150 10% 8%;
+    --foreground: 120 20% 95%;
+
+    --card: 150 10% 12%;
+    --card-foreground: 120 20% 95%;
+
+    --popover: 150 10% 12%;
+    --popover-foreground: 120 20% 95%;
+
+    --primary: 142 60% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --primary-light: 150 10% 15%;
+    --primary-dark: 142 70% 35%;
+
+    --secondary: 38 92% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 150 10% 15%;
+    --muted-foreground: 150 5% 65%;
+
+    --accent: 150 10% 18%;
+    --accent-foreground: 142 60% 50%;
+
+    --border: 150 10% 18%;
+    --input: 150 10% 18%;
+    --ring: 142 60% 45%;
+
+    --splash-bg: 150 10% 8%;
+
+    --nav-bg: 150 10% 12%;
+    --nav-active: 142 60% 45%;
+    --nav-inactive: 150 5% 45%;
+
+    --wallet-gradient-from: 142 60% 45%;
+    --wallet-gradient-to: 142 70% 35%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans transition-colors duration-300;
+    font-family: "Poppins", sans-serif;
+  }
+}
+
+@layer utilities {
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
